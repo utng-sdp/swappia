@@ -180,17 +180,27 @@ class SupabaseOffersRemoteDataSource implements OffersRemoteDataSource {
           rethrow;
         }
 
-        final altPayload = Map<String, dynamic>.from(payload);
-        if (altPayload.containsKey('activa')) {
-          altPayload['activo'] = altPayload.remove('activa');
-        }
-        if (altPayload.containsKey('colonia_comunidad')) {
-          altPayload['colonia'] = altPayload.remove('colonia_comunidad');
+        final resolvedFoto = (payload['foto_url'] ?? '').toString().trim();
+        final pubPayload = <String, dynamic>{
+          'usuario_id': authUser.id,
+          'titulo': offer.titulo,
+          'descripcion': offer.descripcion,
+          'categoria': offer.categoria,
+          'colonia': offer.coloniaComunidad,
+          'modalidad': offer.modalidad,
+          'tipo': offer.titulo.trim().toLowerCase().startsWith('busco')
+              ? 'busco'
+              : 'ofrezco',
+          'fotos': resolvedFoto.isNotEmpty ? [resolvedFoto] : <String>[],
+          'activo': offer.activa,
+        };
+        if (_isValidUuid(offer.id)) {
+          pubPayload['id'] = offer.id;
         }
 
         final response = await _client
             .from('publicaciones')
-            .insert(altPayload)
+            .insert(pubPayload)
             .select()
             .single();
 
@@ -307,9 +317,11 @@ class SupabaseOffersRemoteDataSource implements OffersRemoteDataSource {
             .single();
         return OfferModel.fromJson(response);
       } catch (_) {
+        final isActive =
+            nuevoEstado == 'disponible' || nuevoEstado == 'en_negociacion';
         final response = await _client
             .from('publicaciones')
-            .update({'estado': nuevoEstado})
+            .update({'activo': isActive})
             .eq('id', id)
             .select()
             .single();
