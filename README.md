@@ -59,86 +59,132 @@ Swappia digitaliza y potencia la confianza vecinal a través de un canal hiperlo
 
 ---
 
+## 📋 Resumen Completo de Issues (Tablero Scrum — 100% Completado)
+
+> *Nota: Las issues de seguimiento [#1](https://github.com/utng-sdp/swappia/issues/1) (`Swappia - Sprint 1`) y [#2](https://github.com/utng-sdp/swappia/issues/2) (`registro/login`) fueron agrupadores iniciales del tablero.*
+
+| Issue | Título | Responsable Asignado | Estado |
+| :--- | :--- | :--- | :---: |
+| [#3](https://github.com/utng-sdp/swappia/issues/3) | Configuración Inicial del Repositorio Git y Proyecto Flutter | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#4](https://github.com/utng-sdp/swappia/issues/4) | Redacción del README.md y definición de propuesta de valor | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#5](https://github.com/utng-sdp/swappia/issues/5) | Definición metodológica Scrum y configuración del backlog | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#6](https://github.com/utng-sdp/swappia/issues/6) | `feat(core):` Cliente Singleton de Supabase y configuración de `.env` | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#7](https://github.com/utng-sdp/swappia/issues/7) | `feat(ui):` Sistema de diseño, tema global y UI Kit responsivo | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#8](https://github.com/utng-sdp/swappia/issues/8) | `feat(domain):` Entidad e interfaz del repositorio de usuario (`UserEntity`) | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#9](https://github.com/utng-sdp/swappia/issues/9) | `feat(auth):` Implementación del Data Source remoto con Supabase Auth | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#10](https://github.com/utng-sdp/swappia/issues/10) | `feat(ui):` Pantallas de Inicio de Sesión y Registro de Vecino | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#11](https://github.com/utng-sdp/swappia/issues/11) | `feat(auth):` ViewModel de Autenticación y control de flujo de sesión | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#12](https://github.com/utng-sdp/swappia/issues/12) | `feat(backend):` Tabla PostgreSQL de ofertas y bucket de Supabase Storage | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#13](https://github.com/utng-sdp/swappia/issues/13) | `feat(ui):` Formulario interactivo "Publicar Oferta o Necesidad" | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#14](https://github.com/utng-sdp/swappia/issues/14) | `feat(domain):` Caso de uso `PublishOfferUseCase` y ViewModel de publicación | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#15](https://github.com/utng-sdp/swappia/issues/15) | `feat(backend):` Filtros espaciales por colonia y categoría en `OffersRepository` | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#16](https://github.com/utng-sdp/swappia/issues/16) | `feat(ui):` Diseñar Feed Principal y tarjeta de publicación (`OfferCard`) | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#17](https://github.com/utng-sdp/swappia/issues/17) | `feat(ui):` Barra de búsqueda interactiva y vista de detalle (`OfferDetailView`) | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#18](https://github.com/utng-sdp/swappia/issues/18) | `feat(backend):` Tabla `exchanges` y patrón Factory para tipos de pago | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#19](https://github.com/utng-sdp/swappia/issues/19) | `feat(ui):` Pantalla/Modal "Proponer Intercambio" (`ProposeExchangeDialog`) | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#20](https://github.com/utng-sdp/swappia/issues/20) | `feat(domain):` Caso de uso `ProposeExchangeUseCase` y ViewModel de propuestas | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#21](https://github.com/utng-sdp/swappia/issues/21) | `feat(backend):` Tabla de calificaciones y trigger de reputación vecinal | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#22](https://github.com/utng-sdp/swappia/issues/22) | `feat(ui):` Pantallas "Confirmación de Acuerdo" y "Calificar Vecino" | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#23](https://github.com/utng-sdp/swappia/issues/23) | `feat(realtime):` Integración de Supabase Realtime y `RateUserUseCase` | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+| [#24](https://github.com/utng-sdp/swappia/issues/24) | `test(unit):` Cobertura de pruebas unitarias para repositorios y casos de uso | **Pardo Zamarripa Juan Diego** (`1223100425`) | ✅ Completada |
+| [#25](https://github.com/utng-sdp/swappia/issues/25) | `test(piloto):` Pruebas de campo en colonias piloto y corrección de UI/UX | **Aguayo Santana Carlos Samael** (`1223100396`) | ✅ Completada |
+| [#26](https://github.com/utng-sdp/swappia/issues/26) | `chore(release):` Generación de APK de producción y demostración del PMV | **Loredo Melendez José de Jesús** (`1223100429`) | ✅ Completada |
+
+---
+
 ## 🏃 SPRINT 1
 
-### Entrega 1.1: Documentación Formal y Arquitectura del Proyecto
-* **Responsable:** **Aguayo Santana Carlos Samael** (1223100396)
+### Entrega 1.0: Configuración Inicial del Repositorio Git y Proyecto Flutter (Issue [#3](https://github.com/utng-sdp/swappia/issues/3))
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Descripción de la tarea:** Creación del proyecto Flutter `swappia_app`, inicialización de Git con ramas `main` / `develop`, estructura de arquitectura MVVM por capas (`core/`, `data/`, `domain/`, `presentation/`) y configuración de dependencias base en `pubspec.yaml`.
+* **Tareas Realizadas:**
+  - [x] Inicialización del proyecto Flutter compatible con Dart SDK `^3.0.0`.
+  - [x] Configuración de ramas principales `main` y `develop` en GitHub.
+  - [x] Creación de estructura de carpetas por capas MVVM.
+
+### Entrega 1.1: Documentación Formal y Arquitectura del Proyecto (Issue [#4](https://github.com/utng-sdp/swappia/issues/4))
+* **Responsable:** **Aguayo Santana Carlos Samael** (`1223100396`)
 * **Descripción de la tarea:** Documentación formal del planteamiento del problema en colonias de Dolores Hidalgo, propuesta de valor, stack tecnológico, estrategias de Git/Commits y diagramas de arquitectura en Mermaid.
 * **Tareas Realizadas:**
   - [x] Redacción de datos institucionales y de integrantes.
   - [x] Planteamiento del problema y definición de funcionalidades del MVP.
   - [x] Inclusión de diagrama de flujo y arquitectura MVVM con sintaxis Mermaid.
 * **Criterios de Aceptación Verificados:**
-  - [x] README.md estructurado y renderizando visualmente de forma correcta en GitHub.
+  - [x] `README.md` estructurado y renderizando visualmente de forma correcta en GitHub.
 
-### Entrega 1.2: Dominio y Contratos de Repositorio del Perfil Vecinal
-* **Responsable:** **Loredo Melendez José de Jesús** (1223100429)
-* **Objetivo:** Definir las entidades puras de negocio y los contratos de repositorio para los datos del perfil del vecino (nombre, colonia/comunidad, teléfono, calificación acumulada), asegurando que la capa de dominio permanezca 100% independiente de librerías externas y de la infraestructura de persistencia (Supabase).
+### Entrega 1.2: Definición Metodológica Scrum y Configuración del Backlog (Issue [#5](https://github.com/utng-sdp/swappia/issues/5))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Descripción de la tarea:** Configuración del proyecto en GitHub Projects con tablero Kanban (`Backlog`, `In Progress`, `In Review`, `Done`) y reparto de las 24 issues técnicas a lo largo de los sprints del cuatrimestre.
 * **Tareas Realizadas:**
-  1. **Entidad de Negocio (UserEntity)** en lib/domain/models/user_entity.dart:
-     - Modela la información del vecino: identificador (id), nombre (
-ombre), colonia o comunidad (coloniaComunidad), teléfono (	elefono), reputación (calificacionAcumulada), cantidad de evaluaciones (	otalCalificaciones), fotografía (otoUrl) y fecha de registro (echaRegistro).
+  - [x] Tablero en GitHub Projects V2 ligado al repositorio `utng-sdp/swappia`.
+  - [x] Configuración de columnas del workflow ágil.
+  - [x] Definición de entregables semanales y criterios de aceptación por integrante.
+
+### Entrega 1.3: Dominio y Contratos de Repositorio del Perfil Vecinal (Issue [#8](https://github.com/utng-sdp/swappia/issues/8))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Objetivo:** Definir las entidades puras de negocio y los contratos de repositorio para los datos del perfil del vecino (`nombre`, `colonia/comunidad`, `teléfono`, `calificación acumulada`), asegurando que la capa de dominio permanezca 100% independiente de librerías externas y de la infraestructura de persistencia (Supabase).
+* **Tareas Realizadas:**
+  1. **Entidad de Negocio (`UserEntity`)** en `lib/domain/models/user_entity.dart`:
+     - Modela la información del vecino: identificador (`id`), nombre (`nombre`), colonia o comunidad (`coloniaComunidad`), teléfono (`telefono`), reputación (`calificacionAcumulada`), cantidad de evaluaciones (`totalCalificaciones`), fotografía (`fotoUrl`) y fecha de registro (`fechaRegistro`).
      - Reglas de negocio puras: validación de nombre, formato de teléfono mexicano (10 dígitos), verificación de perfil completo, determinación de confiabilidad vecinal y formateo de reputación comunitaria.
-     - Inmutabilidad y métodos de valor (copyWith, operator ==, hashCode).
-  2. **Contrato de Repositorio (UserRepository)** en lib/domain/repositories/user_repository.dart:
-     - Interfaz abstracta que define las operaciones del ciclo de vida del perfil del vecino (getUserById, getCurrentUser, createUser, updateUser, getUsersByColonia y updateRating) sin acoplamiento a servicios externos.
-  3. **Mappers y Modelo de Datos (UserModel)** en lib/data/models/user_model.dart:
-     - Representación de datos para la capa de persistencia compatible con PostgreSQL y Supabase (convención snake_case).
-     - Mappers bidireccionales 	oEntity() y UserModel.fromEntity(...) para desacoplar el dominio del esquema de datos.
-  4. **Pruebas Unitarias** en 	est/user_test.dart:
-     - Cobertura de validaciones de negocio en UserEntity, verificación del contrato UserRepository y testeo de mappers/serialización JSON.
+     - Inmutabilidad y métodos de valor (`copyWith`, `operator ==`, `hashCode`).
+  2. **Contrato de Repositorio (`UserRepository`)** en `lib/domain/repositories/user_repository.dart`:
+     - Interfaz abstracta que define las operaciones del ciclo de vida del perfil del vecino (`getUserById`, `getCurrentUser`, `createUser`, `updateUser`, `getUsersByColonia` y `updateRating`) sin acoplamiento a servicios externos.
+  3. **Mappers y Modelo de Datos (`UserModel`)** en `lib/data/models/user_model.dart`:
+     - Representación de datos para la capa de persistencia compatible con PostgreSQL y Supabase (convención `snake_case`).
+     - Mappers bidireccionales `toEntity()` y `UserModel.fromEntity(...)` para desacoplar el dominio del esquema de datos.
+  4. **Pruebas Unitarias** en `test/user_test.dart`:
+     - Cobertura de validaciones de negocio en `UserEntity`, verificación del contrato `UserRepository` y testeo de mappers/serialización JSON.
 
 ---
 
 ## 🏃 SPRINT 2
 
-### Entrega 2.1: Cliente Singleton de Supabase y Configuración de .env (Issue [#6](https://github.com/utng-sdp/swappia/issues/6))
-* **Responsable:** **Pardo Zamarripa Juan Diego** (1223100425)
-* **Objetivo:** Implementar el cliente Singleton para gestionar la conexión global con Supabase mediante variables de entorno seguras (SUPABASE_URL y SUPABASE_ANON_KEY).
+### Entrega 2.1: Cliente Singleton de Supabase y Configuración de `.env` (Issue [#6](https://github.com/utng-sdp/swappia/issues/6))
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Objetivo:** Implementar el cliente Singleton para gestionar la conexión global con Supabase mediante variables de entorno seguras (`SUPABASE_URL` y `SUPABASE_ANON_KEY`).
 * **Tareas Realizadas:**
-  1. **Soporte para variables de entorno (lutter_dotenv)**:
-     - Integración de lutter_dotenv en pubspec.yaml y declaración en la sección ssets: - .env.
-     - Protección de credenciales sensibles agregando .env al .gitignore.
-     - Archivo plantilla .env.example con variables de referencia (SUPABASE_URL, SUPABASE_ANON_KEY).
-  2. **Cliente Singleton de Supabase (SupabaseService)** en lib/core/services/supabase_service.dart:
-     - Implementación del patrón **Singleton** (constructor privado _internal, constructor actory y getter estático instance).
-     - Getters utilitarios para cliente (client), autenticación (uth) y usuario (currentUser).
-     - Normalización y validación defensiva de SUPABASE_URL y SUPABASE_ANON_KEY.
-  3. **Inicialización asíncrona en el arranque** en lib/main.dart:
-     - Carga segura de variables de entorno con dotenv.load() e inicialización de la conexión de Supabase antes de ejecutar 
-unApp().
-  4. **Pruebas Unitarias** en 	est/supabase_service_test.dart:
+  1. **Soporte para variables de entorno (`flutter_dotenv`)**:
+     - Integración de `flutter_dotenv` en `pubspec.yaml` y declaración en la sección `assets: - .env`.
+     - Protección de credenciales sensibles agregando `.env` al `.gitignore`.
+     - Archivo plantilla `.env.example` con variables de referencia (`SUPABASE_URL`, `SUPABASE_ANON_KEY`).
+  2. **Cliente Singleton de Supabase (`SupabaseService`)** en `lib/core/services/supabase_service.dart`:
+     - Implementación del patrón **Singleton** (constructor privado `_internal`, constructor `factory` y getter estático `instance`).
+     - Getters utilitarios para cliente (`client`), autenticación (`auth`) y usuario (`currentUser`).
+     - Normalización y validación defensiva de `SUPABASE_URL` y `SUPABASE_ANON_KEY`.
+  3. **Inicialización asíncrona en el arranque** en `lib/main.dart`:
+     - Carga segura de variables de entorno con `dotenv.load()` e inicialización de la conexión de Supabase antes de ejecutar `runApp()`.
+  4. **Pruebas Unitarias** en `test/supabase_service_test.dart`:
      - Pruebas del patrón Singleton y verificación de conexión con cliente simulado.
 
-### Entrega 2.2: Sistema de Diseño, Tema Global y UI Kit Responsivo (eat(ui))
-* **Responsable:** **Aguayo Santana Carlos Samael** (1223100396)
-* **Objetivo:** Diseñar el tema visual de Swappia definiendo colores institucionales (arcilla/terracota de Dolores Hidalgo y verde intercambio comunitario), fuentes, bordes redondeados y componentes atómicos reutilizables (CustomButton, CustomTextField) en lib/core/theme/ y lib/presentation/widgets/.
+### Entrega 2.2: Sistema de Diseño, Tema Global y UI Kit Responsivo (Issue [#7](https://github.com/utng-sdp/swappia/issues/7))
+* **Responsable:** **Aguayo Santana Carlos Samael** (`1223100396`)
+* **Objetivo:** Diseñar el tema visual de Swappia definiendo colores institucionales (arcilla/terracota de Dolores Hidalgo y verde intercambio comunitario), fuentes, bordes redondeados y componentes atómicos reutilizables (`CustomButton`, `CustomTextField`) en `lib/core/theme/` y `lib/presentation/widgets/`.
 * **Tareas Realizadas:**
-  1. **Tokens de Color (AppColors)** en lib/core/theme/app_colors.dart:
-     - Paleta identitaria: Primario terracota (#C84B31), secundario verde trueque (#2E7D32), terciario ámbar (#D97706).
+  1. **Tokens de Color (`AppColors`)** en `lib/core/theme/app_colors.dart`:
+     - Paleta identitaria: Primario terracota (`#C84B31`), secundario verde trueque (`#2E7D32`), terciario ámbar (`#D97706`).
      - Tokens adaptativos para superficies, textos, bordes y fondos en tema claro y oscuro.
-  2. **Configuración Centralizada del Tema (AppTheme)** en lib/core/theme/app_theme.dart:
-     - Implementación completa de **Material 3** (useMaterial3: true) para lightTheme y darkTheme.
-     - Estilización central de botones, inputs, AppBar, tarjetas y divisores.
-  3. **Componente Reutilizable CustomButton** en lib/presentation/widgets/custom_button.dart:
-     - Variantes primary, secondary, outlined, 	onal y 	ext.
-     - Tamaños small, medium y large.
-     - Estado de carga isLoading con spinner integrado accesible sin alterar dimensiones.
-  4. **Componente Reutilizable CustomTextField** en lib/presentation/widgets/custom_text_field.dart:
-     - Modo contraseña interactivo con toggle de visibilidad (isPassword: true).
+  2. **Configuración Centralizada del Tema (`AppTheme`)** en `lib/core/theme/app_theme.dart`:
+     - Implementación completa de **Material 3** (`useMaterial3: true`) para `lightTheme` y `darkTheme`.
+     - Estilización central de botones, inputs, `AppBar`, tarjetas y divisores.
+  3. **Componente Reutilizable `CustomButton`** en `lib/presentation/widgets/custom_button.dart`:
+     - Variantes `primary`, `secondary`, `outlined`, `tonal` y `text`.
+     - Tamaños `small`, `medium` y `large`.
+     - Estado de carga `isLoading` con spinner integrado accesible sin alterar dimensiones.
+  4. **Componente Reutilizable `CustomTextField`** en `lib/presentation/widgets/custom_text_field.dart`:
+     - Modo contraseña interactivo con toggle de visibilidad (`isPassword: true`).
      - Soporte para etiquetas, sugerencias, iconos, textos de error y multilínea.
-  5. **Pantalla Demostrativa y Pruebas**:
-     - Catálogo interactivo de componentes en lib/main.dart.
-     - 9 pruebas automatizadas en 	est/ui_kit_test.dart aprobadas al 100%.
+  5. **Pruebas de UI Kit**:
+     - 9 pruebas automatizadas en `test/ui_kit_test.dart` aprobadas al 100%.
 
 #### Criterios de Aceptación Verificados:
 - [x] **Todos los componentes responden al tema oscuro/claro y mantienen consistencia visual.**
-- [x] **100% de pruebas unitarias y de widgets aprobadas (flutter test).**
-- [x] **Validación de linter superada con cero errores (flutter analyze = No issues found).**
+- [x] **100% de pruebas unitarias y de widgets aprobadas (`flutter test`).**
+- [x] **Validación de linter superada con cero errores (`flutter analyze = No issues found`).**
 
-### Entrega 2.3: Gestión de Estado, Reactividad y Flujo de Autenticación (`feat(auth)`)
-* **Responsable:** **Loredo Melendez José de Jesús** (1223100429)
-* **Objetivo:** Desarrollar el flujo interactivo de autenticación conectando ViewModel con la interfaz visual, gestionando estados asíncronos y persistiendo la sesión de forma reactiva hacia el Feed principal.
+### Entrega 2.3: Gestión de Estado, Reactividad y Flujo de Autenticación (Issue [#11](https://github.com/utng-sdp/swappia/issues/11))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Objetivo:** Desarrollar el flujo interactivo de autenticación conectando `AuthViewModel` con la interfaz visual, gestionando estados asíncronos y persistiendo la sesión de forma reactiva hacia el Feed principal.
 * **Tareas Realizadas:**
   1. **Casos de Uso de Autenticación** en `lib/domain/usecases/`:
      - Implementación de `LoginUseCase`, `RegisterUseCase` y `GetSessionUseCase`.
@@ -146,7 +192,7 @@ unApp().
      - Estados `initial`, `loading`, `authenticated`, `unauthenticated` y `error`.
      - Métodos reactivos para `login`, `register`, `logout` y `checkSession`.
   3. **Vistas de Autenticación y Navegación**:
-     - `LoginView` y `RegisterView` con validaciones de formulario completas.
+     - `LoginView` y `RegisterView` con validaciones de formulario completas y persistencia en `SharedPreferences`.
      - Redirección automática y fluida al `FeedView` al autenticarse.
 
 ### Entrega 2.4: Pantallas de Inicio de Sesión y Registro de Vecino (Issue [#10](https://github.com/utng-sdp/swappia/issues/10))
@@ -307,48 +353,99 @@ unApp().
 
 ---
 
-### Entrega 2.10: Compatibilidad Bidireccional de Esquema Supabase (publicaciones / offers) y Fix de Persistencia
-* **Responsable:** Pardo Zamarripa Juan Diego (1223100425)
-* **Objetivo:** Resolver el error en tiempo de ejecución Could not find the 'activa' column of 'publicaciones' in the schema cache al guardar ofertas desde CreateOfferView y sincronizar el Feed.
+### Entrega 2.10: Caso de Uso `PublishOfferUseCase` y `CreateOfferViewModel` (Issue [#14](https://github.com/utng-sdp/swappia/issues/14))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Objetivo:** Implementar el caso de uso `PublishOfferUseCase` con validaciones de reglas de negocio (campos obligatorios, formato de foto y consistencia de precio) y su ViewModel correspondiente.
+* **Tareas Realizadas:**
+  - [x] Creación de `PublishOfferUseCase` en `lib/domain/usecases/publish_offer_usecase.dart`.
+  - [x] Creación de `CreateOfferViewModel` en `lib/presentation/viewmodels/create_offer_viewmodel.dart` para el proceso asíncrono y limpieza reactiva del formulario.
+  - [x] Cobertura de pruebas unitarias en `test/publish_offer_usecase_test.dart` y `test/create_offer_viewmodel_test.dart`.
+
+### Entrega 2.11: Barra de Búsqueda Interactiva y Vista de Detalle (`OfferDetailView`) (Issue [#17](https://github.com/utng-sdp/swappia/issues/17))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Objetivo:** Conectar la lógica de búsqueda activa con debounce en `FeedViewModel` con la barra de búsqueda del Feed y maquetar la pantalla de detalle de publicación (`OfferDetailView`).
+* **Tareas Realizadas:**
+  - [x] Búsqueda reactiva con debounce en `FeedViewModel` (`lib/presentation/viewmodels/feed_viewmodel.dart`) y barra interactiva en `FeedView`.
+  - [x] Maquetación completa de `OfferDetailView` (`lib/presentation/views/exchange/offer_detail_view.dart`) con navegación por argumentos y botón "Proponer Intercambio".
+  - [x] Pruebas de navegación y widget en `test/feed_navigation_test.dart` y `test/offer_detail_view_test.dart`.
+
+### Entrega 2.12: Compatibilidad Bidireccional de Esquema Supabase (`publicaciones` / `offers`) y Fix de Persistencia
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Objetivo:** Resolver incompatibilidades de esquema entre `offers` y `publicaciones`, validar la sesión activa y subir fotografías locales a Supabase Storage.
 * **Componentes adaptados:**
-  1. lib/data/datasources/remote/offers_remote_datasource.dart:
-     - Normalización estricta del payload hacia publicaciones mapeando columnas reales de PostgreSQL (id, usuario_id, 	itulo, descripcion, categoria, colonia, ctivo, otos, modalidad, 	ipo, created_at).
-     - Subida automática de imágenes locales a Supabase Storage con fallback resiliente.
-     - Extracción segura del UUID del usuario autenticado en la sesión de Supabase (_client.auth.currentUser?.id).
-     - Corrección en consultas de filtrado hiperlocal (getFilteredOffers), detalle (getOfferById) y desactivación (deleteOffer).
-  2. lib/data/models/offer_model.dart:
-     - Soporte híbrido en OfferModel.fromJson para interpretar tanto columnas en español (ctivo, otos array, colonia, created_at) como en formato estándar (ctiva, oto_url, colonia_comunidad, echa_publicacion).
-  3. 	est/offers_remote_datasource_test.dart:
-     - Nueva suite de pruebas unitarias validando el mapeo e integridad de datos provenientes de la tabla publicaciones de Supabase.
+  1. `lib/data/datasources/remote/offers_remote_datasource.dart`:
+     - Normalización del payload mapeando columnas de PostgreSQL (`id`, `usuario_id`, `titulo`, `descripcion`, `categoria`, `colonia_comunidad`, `activa`, `foto_url`, `modalidad`, `fecha_publicacion`) con respaldo a `publicaciones` únicamente ante tabla ausente.
+     - Subida automática de imágenes locales al bucket `offer_images` y validación de sesión activa (`_client.auth.currentUser?.id`).
+  2. `lib/data/models/offer_model.dart`:
+     - Soporte híbrido en `OfferModel.fromJson` para interpretar columnas en ambos esquemas (`activa`/`activo`, `foto_url`/`fotos`, `colonia_comunidad`/`colonia`, `fecha_publicacion`/`created_at`).
+  3. `test/offers_remote_datasource_test.dart`:
+     - Suite de pruebas unitarias validando el mapeo e integridad de datos provenientes de Supabase.
 
 ---
 
 ## 🏃 SPRINT 3 & CIERRE MVP
 
-### Entrega 3.1: APIs de Códigos Postales y Listas Desplegables en Cascada (`C.P. -> Municipio -> Colonia`)
-* **Servicio (`PostalCodeService`)** en `lib/core/services/postal_code_service.dart`:
-  - Consulta en paralelo a las APIs públicas mexicanas **OpenDataSoft Geonames MX** y **Zippopotam.us MX** con caché en memoria y respaldo local para Dolores Hidalgo y Guanajuato.
-* **Componente Reutilizable (`PostalCodeLocationSelector`)** en `lib/presentation/widgets/postal_code_location_selector.dart`:
-  - Al elegir un Código Postal en la lista desplegable, se autollenan automáticamente las listas desplegables de **Municipio** y **Colonia / Comunidad**.
-  - Integrado en `RegisterView`, `CreateOfferView` y en el panel de filtros de `FeedView`.
+### Entrega 3.1: Tabla `exchanges` y Patrón Factory para Tipos de Pago (Issue [#18](https://github.com/utng-sdp/swappia/issues/18))
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Tareas Realizadas:**
+  - [x] Migración SQL `supabase/migrations/20261023_create_exchanges.sql` creando la tabla `exchanges` con llaves foráneas a `offers` y `auth.users`, políticas RLS y publicación en `supabase_realtime`.
+  - [x] Implementación de `ExchangeFactory` en `lib/domain/factories/exchange_factory.dart` junto con las clases derivadas `CashExchange`, `BarterExchange` y `MixedExchange`.
+  - [x] Actualización de `ExchangeEntity`, `ExchangeModel` y `SupabaseExchangeRemoteDataSource`.
 
-### Entrega 3.2: Tabla `exchanges`, Patrón Factory y Modal "Proponer Intercambio" (Issues [#18](https://github.com/utng-sdp/swappia/issues/18) y [#19](https://github.com/utng-sdp/swappia/issues/19))
-* **Migración PostgreSQL** en `supabase/migrations/20261023_create_exchanges.sql` con RLS y publicación en `supabase_realtime`.
-* **Patrón Factory (`ExchangeFactory`)** en `lib/domain/factories/exchange_factory.dart` con clases derivadas `CashExchange`, `BarterExchange` y `MixedExchange`.
-* **Modal `ProposeExchangeDialog`** en `lib/presentation/views/exchange/propose_exchange_dialog.dart` con selector de modalidad (`ChoiceChip`), selector opcional de bien propio y validación de propuesta.
+### Entrega 3.2: Pantalla/Modal "Proponer Intercambio" (`ProposeExchangeDialog`) (Issue [#19](https://github.com/utng-sdp/swappia/issues/19))
+* **Responsable:** **Aguayo Santana Carlos Samael** (`1223100396`)
+* **Tareas Realizadas:**
+  - [x] Diseño del modal `ProposeExchangeDialog` en `lib/presentation/views/exchange/propose_exchange_dialog.dart` con `ChoiceChip`s para modalidad (`Trueque`, `Efectivo`, `Mixto`).
+  - [x] Selector opcional de publicación propia para ofrecer a cambio y campo de compensación monetaria en MXN.
+  - [x] Validación de propuesta e integración directa en `OfferDetailView`.
 
-### Entrega 3.3: Tabla `ratings`, Trigger de Reputación y Pantallas de Confirmación / Calificación (Issues [#21](https://github.com/utng-sdp/swappia/issues/21) y [#22](https://github.com/utng-sdp/swappia/issues/22))
-* **Migración PostgreSQL** en `supabase/migrations/20261024_create_ratings_and_reputation_trigger.sql` con trigger `trg_ratings_recalculate_reputation` que recalcula `rating_avg` en `profiles`.
-* **Repositorio `RatingsRepositoryImpl`** en `lib/data/repositories/ratings_repository_impl.dart` conectado a `RateUserUseCase`.
-* **Pantallas** `ExchangeConfirmationView` (`lib/presentation/views/exchange/exchange_confirmation_view.dart`) y `RateUserView` (`lib/presentation/views/exchange/rate_user_view.dart`) con valoración de 1 a 5 estrellas y confirmación visual.
+### Entrega 3.3: Caso de Uso `ProposeExchangeUseCase` y `ExchangeViewModel` (Issue [#20](https://github.com/utng-sdp/swappia/issues/20))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Tareas Realizadas:**
+  - [x] Implementación de `ProposeExchangeUseCase` en `lib/domain/usecases/propose_exchange_usecase.dart` instanciando acuerdos mediante `ExchangeFactory`.
+  - [x] Implementación de `ExchangeViewModel` en `lib/presentation/viewmodels/exchange_viewmodel.dart` controlando envío, aceptación/rechazo y estado `"En propuesta"` / `"Pendiente de Aceptación"`.
+  - [x] Pruebas de flujo en `test/propose_exchange_usecase_test.dart`, `test/exchange_viewmodel_test.dart` y `test/exchange_ui_flow_test.dart`.
 
-### Entrega 3.4: Pruebas Unitarias, Pruebas Piloto UI/UX y Release APK (Issues [#24](https://github.com/utng-sdp/swappia/issues/24), [#25](https://github.com/utng-sdp/swappia/issues/25) y [#26](https://github.com/utng-sdp/swappia/issues/26))
-* **Cobertura de pruebas**: `test/exchange_factory_test.dart`, `test/ratings_repository_test.dart`, `test/postal_code_service_test.dart`, `test/exchange_views_and_dialog_test.dart` y `test/pilot_responsive_ui_test.dart`.
-* **Pulido UI/UX**: Prevención de `RenderFlex overflow` en `CustomButton` y `FeedView`, además de transiciones suaves entre rutas en `lib/main.dart`.
-* **Build de producción**: Generación de `.apk` de lanzamiento mediante `flutter build apk --release`.
+### Entrega 3.4: Tabla de Calificaciones y Trigger de Reputación Vecinal (Issue [#21](https://github.com/utng-sdp/swappia/issues/21))
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Tareas Realizadas:**
+  - [x] Migración SQL `supabase/migrations/20261024_create_ratings_and_reputation_trigger.sql` con tabla `ratings` y trigger `trg_ratings_recalculate_reputation` que recalcula automáticamente `rating_avg`, `calificacion_acumulada` y `total_calificaciones` en `profiles`.
+  - [x] Implementación de `RatingEntity`, `RatingModel`, `RatingsRemoteDataSource` y `RatingsRepositoryImpl` (`lib/data/repositories/ratings_repository_impl.dart`).
+
+### Entrega 3.5: Pantallas "Confirmación de Acuerdo" y "Calificar Vecino" (Issue [#22](https://github.com/utng-sdp/swappia/issues/22))
+* **Responsable:** **Aguayo Santana Carlos Samael** (`1223100396`)
+* **Tareas Realizadas:**
+  - [x] Vista `ExchangeConfirmationView` (`lib/presentation/views/exchange/exchange_confirmation_view.dart`) con resumen del trueque/pago y acciones para confirmar o rechazar el acuerdo.
+  - [x] Vista `RateUserView` (`lib/presentation/views/exchange/rate_user_view.dart`) con selector interactivo de 1 a 5 estrellas, comentario opcional y pantalla de agradecimiento.
+
+### Entrega 3.6: Integración de Supabase Realtime y `RateUserUseCase` (Issue [#23](https://github.com/utng-sdp/swappia/issues/23))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Tareas Realizadas:**
+  - [x] Suscripción a WebSockets con Supabase Realtime (`listenToExchangeUpdates`) en `SupabaseExchangeRemoteDataSource` y `ExchangeViewModel`.
+  - [x] Implementación de `RateUserUseCase` (`lib/domain/usecases/rate_user_usecase.dart`) conectado a `UserRepository` y `RatingsRepository`.
+  - [x] Pruebas de actualización en vivo y calificación en `test/realtime_exchange_test.dart` y `test/rate_user_usecase_test.dart`.
+
+### Entrega 3.7: Cobertura de Pruebas Unitarias para Repositorios y Casos de Uso (Issue [#24](https://github.com/utng-sdp/swappia/issues/24))
+* **Responsable:** **Pardo Zamarripa Juan Diego** (`1223100425`)
+* **Tareas Realizadas:**
+  - [x] Pruebas unitarias de `ExchangeFactory` (`test/exchange_factory_test.dart`), `RatingsRepositoryImpl` (`test/ratings_repository_test.dart`) y `PostalCodeService` (`test/postal_code_service_test.dart`).
+  - [x] Suite completa de 26 archivos de prueba (`125` casos totales) pasando al 100% en `flutter test`.
+
+### Entrega 3.8: Pruebas de Campo en Colonias Piloto, APIs de Códigos Postales y Corrección UI/UX (Issue [#25](https://github.com/utng-sdp/swappia/issues/25))
+* **Responsable:** **Aguayo Santana Carlos Samael** (`1223100396`)
+* **Tareas Realizadas:**
+  - [x] Servicio `PostalCodeService` (`lib/core/services/postal_code_service.dart`) consultando en paralelo OpenDataSoft Geonames MX y Zippopotam.us MX con selector en cascada `PostalCodeLocationSelector` (`Código Postal -> Municipio -> Colonia`) integrado en `RegisterView`, `CreateOfferView` y filtros de `FeedView`.
+  - [x] Barra de navegación inferior de 4 pestañas (`Explorar`, `Mis Ofertas`, `Acuerdos`, `Perfil`), prevención de *RenderFlex overflow* en `CustomButton` / `FeedView` y transiciones suaves entre rutas en `lib/main.dart`.
+  - [x] Validación en emulador Android y pruebas responsivas en pantallas de `360px` (`test/pilot_responsive_ui_test.dart` y `test/exchange_views_and_dialog_test.dart`).
+
+### Entrega 3.9: Generación de APK de Producción y Demostración del PMV (Issue [#26](https://github.com/utng-sdp/swappia/issues/26))
+* **Responsable:** **Loredo Melendez José de Jesús** (`1223100429`)
+* **Tareas Realizadas:**
+  - [x] Configuración de permiso `INTERNET` en `android/app/src/main/AndroidManifest.xml`, validación de `.env` productivo y limpieza de caché con `flutter clean`.
+  - [x] Compilación exitosa de APK de producción mediante `flutter build apk --release` (`build/app/outputs/flutter-apk/app-release.apk`).
+  - [x] Instalación limpia y verificación de extremo a extremo (registro, inicio de sesión, publicación con foto en Supabase Storage y listado en Feed).
 
 ---
-
 
 ## Arquitectura de Software
 
